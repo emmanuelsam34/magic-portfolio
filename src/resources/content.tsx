@@ -2,14 +2,14 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Logo, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
+  firstName: "Anabel",
+  lastName: "Henshaw",
+  name: `Anabel Henshaw`,
+  role: "Marketing Strategist & CRM Leader",
   avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  email: "anabelhenshaw@gmail.com",
+  location: "Africa/Lagos", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["English"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter: Newsletter = {
@@ -22,24 +22,19 @@ const social: Social = [
   // Links are automatically displayed.
   // Import new icons in /once-ui/icons.ts
   {
-    name: "GitHub",
-    icon: "github",
-    link: "https://github.com/once-ui-system",
-  },
-  {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/anabelhenshaw/",
   },
   {
     name: "Threads",
     icon: "threads",
-    link: "https://www.threads.com/@once_ui",
+    link: "https://www.threads.com/@anabelhenshaw",
   },
   {
     name: "Email",
     icon: "email",
-    link: `mailto:${person.email}`,
+    link: `mailto:anabelhenshaw@gmail.com`,
   },
 ];
 
@@ -48,31 +43,26 @@ const home: Home = {
   image: "/images/og/home.jpg",
   label: "Home",
   title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  description: `Portfolio showcasing ${person.role} work and case studies`,
+  headline: <>Marketing Strategist & CRM Leader — <br />Turning Insight into Impact</>,
   featured: {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">Case Studies</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
           Featured work
         </Text>
       </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "/work",
   },
   subline: (
     <>
-      I'm Selene, a design engineer at{" "}
-      <Logo
-        dark
-        icon="/trademarks/wordmark-dark.svg"
-        style={{ display: "inline-flex", top: "0.25em", marginLeft: "-0.25em" }}
-      />
-      , where I craft intuitive
-      <br /> user experiences. After hours, I build my own projects.
+      Hi, I'm Anabel. I help brands build relationships that drive growth through storytelling, data, and empathy.
+      <br /><br />
+      Let's build better customer experiences together.
     </>
   ),
 };
@@ -81,7 +71,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from ${person.location}`,
+  description: `Meet ${person.name}, ${person.role} based in ${person.location}`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -98,9 +88,19 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Anabel is a marketing strategist and CRM leader focused on building customer relationships
+        that drive growth. She blends storytelling, data, and empathy to create campaigns that
+        reactivate, retain, and expand customer value across the lifecycle.
+        <br /><br />
+        Her work style is empathetic, data-informed, and strategy-driven. She believes that the
+        best marketing comes from understanding not just what customers buy, but why they buy—and
+        using that insight to build relationships that last. Whether it's reactivating dormant customers,
+        launching new products, or building cross-brand ecosystems, Anabel approaches each challenge
+        with a combination of analytical rigor and human understanding.
+        <br /><br />
+        What drives her? The belief that connecting people with purpose—through meaningful campaigns,
+        thoughtful segmentation, and authentic storytelling—is how brands build lasting relationships
+        and sustainable growth.
       </>
     ),
   },
@@ -109,44 +109,43 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Jollof.com",
+        timeframe: "2023 - 2024",
+        role: "CRM Lead",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            Reactivated 280+ customers with a lifecycle retention campaign; boosted repeat orders by 15%.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Designed cross-sell strategy across brands (Jollof + EBS + Afrofusion) to lift AOV by 24%.
           </>,
+          <>
+            Built comprehensive ecosystem marketing approach, increasing cross-brand purchases by 156%.
+          </>,
+          <>
+          Designed and implemented a CRM system to streamline customer data management and improve operational efficiency.
+          </>,
+          <>
+          Implemented a data-driven approach to customer segmentation, enabling targeted marketing campaigns that increased engagement by 30%.
+          </>,
+          <>
+          Launched acquisition and retention campaign for Wallet & Pay4Me; achieved 42% user activation rate.
+        </>,
+        <>
+          Built engagement programs with clear messaging and data-driven segmentation, improving retention by 18%.
+        </>,
+        <>
+          Simplified payment flow communication, resulting in 35% improvement in completion rates.
+        </>,
         ],
         images: [
-          // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
+            src: "/images/projects/project-01/2149337291.jpg",
+            alt: "Lifecycle campaign visuals",
             width: 16,
             height: 9,
           },
         ],
-      },
-      {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
-        achievements: [
-          <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
-          </>,
-          <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
-          </>,
-        ],
-        images: [],
       },
     ],
   },
@@ -155,12 +154,12 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "University of Calabar",
+        description: <>BSc. Computer Science (2018 - 2022)</>,
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Microverse",
+        description: <>Full Stack Web Development (2025 - 2025)</>,
       },
     ],
   },
@@ -169,61 +168,39 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
+        title: "CRM & Lifecycle",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>Segmentation, automation, journeys, retention, win-back, cross-sell, A/B testing.</>
         ),
         tags: [
-          {
-            name: "Figma",
-            icon: "figma",
-          },
+          { name: "HubSpot", icon: "hubspot" },
+          { name: "Salesforce", icon: "salesforce" },
+          { name: "Zoho", icon: "zoho" },
         ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
-        title: "Next.js",
+        title: "Data & Analytics",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>Excel, GA, cohort analysis, dashboards, KPI frameworks for lifecycle health.</>
         ),
         tags: [
-          {
-            name: "JavaScript",
-            icon: "javascript",
-          },
-          {
-            name: "Next.js",
-            icon: "nextjs",
-          },
-          {
-            name: "Supabase",
-            icon: "supabase",
-          },
+          { name: "Excel", icon: "excel" },
+          { name: "Google Analytics", icon: "google" },
         ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+        images: [],
+      },
+      {
+        title: "Content & Tools",
+        description: (
+          <>Copywriting, campaign ops; Canva, WordPress, Meta Business Suite.</>
+        ),
+        tags: [
+          { name: "Canva", icon: "canva" },
+          { name: "WordPress", icon: "wordpress" },
         ],
-      },  
+        images: [],
+      },
     ],
   },
 };
@@ -240,8 +217,8 @@ const blog: Blog = {
 const work: Work = {
   path: "/work",
   label: "Work",
-  title: `Projects – ${person.name}`,
-  description: `Design and dev projects by ${person.name}`,
+  title: `Case Studies – ${person.name}`,
+  description: `Marketing and CRM case studies by ${person.name}`,
   // Create new project pages by adding a new .mdx file to app/blog/posts
   // All projects will be listed on the /home and /work routes
 };
