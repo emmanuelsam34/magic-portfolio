@@ -143,7 +143,7 @@ const about: About = {
             src: "/images/projects/project-01/2149337291.jpg",
             alt: "Lifecycle campaign visuals",
             width: 16,
-            height: 9,
+            height: 9, 
           },
         ],
       },

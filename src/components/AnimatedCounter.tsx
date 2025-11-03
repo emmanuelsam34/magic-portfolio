@@ -2,14 +2,15 @@
 
 import { useEffect, useState, useRef } from "react";
 import { Text } from "@once-ui-system/core";
+import React from "react";
 
 interface AnimatedCounterProps {
   value: number;
   suffix?: string;
   duration?: number;
-  variant?: string;
-  onBackground?: string;
-  align?: "left" | "center" | "right";
+  variant?: React.ComponentProps<typeof Text>["variant"];
+  onBackground?: React.ComponentProps<typeof Text>["onBackground"];
+  align?: React.ComponentProps<typeof Text>["align"];
 }
 
 export function AnimatedCounter({ 
