@@ -52,7 +52,7 @@ export default function About() {
     },
   ];
   return (
-    <Column maxWidth="m">
+        <Column maxWidth="m" paddingX="l" s={{ paddingX: "l" }}>
       <Schema
         as="webPage"
         baseURL={baseURL}
@@ -85,7 +85,13 @@ export default function About() {
             top="64"
             fitHeight
             position="sticky"
-            s={{ position: "relative", style: { top: "auto" } }}
+            s={{ 
+              position: "relative", 
+              style: { top: "auto" },
+              paddingX: "l",
+              paddingTop: "xl",
+              paddingBottom: "l"
+            }}
             xs={{ style: { top: "auto" } }}
             minWidth="160"
             paddingX="l"
@@ -112,13 +118,14 @@ export default function About() {
             )}
           </Column>
         )}
-        <Column className={styles.blockAlign} flex={9} maxWidth={40}>
+        <Column className={`${styles.blockAlign} ${styles.mainColumn}`} flex={9} maxWidth={40}>
           <Column
             id={about.intro.title}
             fillWidth
             minHeight="160"
             vertical="center"
             marginBottom="32"
+            className={styles.introSection}
           >
             {about.calendar.display && (
               <Row
@@ -130,7 +137,7 @@ export default function About() {
                 gap="8"
                 marginBottom="m"
                 vertical="center"
-                className={styles.blockAlign}
+                className={`${styles.blockAlign} ${styles.calendarButton}`}
                 style={{
                   backdropFilter: "blur(var(--static-space-1))",
                 }}
@@ -203,7 +210,13 @@ export default function About() {
 
           {about.intro.display && (
             <RevealFx translateY="8" delay={0.1}>
-              <Column textVariant="body-default-l" fillWidth gap="m" marginBottom="xl">
+              <Column 
+                textVariant="body-default-l" 
+                fillWidth 
+                gap="m" 
+                marginBottom="xl"
+                className={styles.introText}
+              >
                 {about.intro.description}
               </Column>
             </RevealFx>
@@ -212,11 +225,17 @@ export default function About() {
           {about.work.display && (
             <>
               <RevealFx translateY="8">
-                <Heading as="h2" id={about.work.title} variant="display-strong-s" marginBottom="m">
+                <Heading 
+                  as="h2" 
+                  id={about.work.title} 
+                  variant="display-strong-s" 
+                  marginBottom="m"
+                  className={styles.contentSection}
+                >
                   {about.work.title}
                 </Heading>
               </RevealFx>
-              <Column fillWidth gap="l" marginBottom="40">
+              <Column fillWidth gap="l" marginBottom="40" className={styles.contentSection}>
                 {about.work.experiences.map((experience, index) => (
                   <Column key={`${experience.company}-${experience.role}-${index}`} fillWidth>
                     <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
@@ -275,11 +294,17 @@ export default function About() {
           {about.studies.display && (
             <>
               <RevealFx translateY="8">
-                <Heading as="h2" id={about.studies.title} variant="display-strong-s" marginBottom="m">
+                <Heading 
+                  as="h2" 
+                  id={about.studies.title} 
+                  variant="display-strong-s" 
+                  marginBottom="m"
+                  className={styles.contentSection}
+                >
                   {about.studies.title}
                 </Heading>
               </RevealFx>
-              <Column fillWidth gap="l" marginBottom="40">
+              <Column fillWidth gap="l" marginBottom="40" className={styles.contentSection}>
                 {about.studies.institutions.map((institution, index) => (
                   <Column key={`${institution.name}-${index}`} fillWidth gap="4">
                     <Text id={institution.name} variant="heading-strong-l">
@@ -302,11 +327,12 @@ export default function About() {
                   id={about.technical.title}
                   variant="display-strong-s"
                   marginBottom="40"
+                  className={styles.contentSection}
                 >
                   {about.technical.title}
                 </Heading>
               </RevealFx>
-              <Column fillWidth gap="l">
+              <Column fillWidth gap="l" className={styles.contentSection}>
                 {about.technical.skills.map((skill, index) => (
                   <Column key={`${skill}-${index}`} fillWidth gap="4">
                     <Text id={skill.title} variant="heading-strong-l">

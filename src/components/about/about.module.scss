@@ -8,12 +8,137 @@
     }
 }
 
+.contentSection {
+    padding-left: 0;
+    padding-right: 0;
+
+    @media (max-width: breakpoints.$s) {
+        padding-left: var(--static-space-l);
+        padding-right: var(--static-space-l);
+    }
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    @media (max-width: breakpoints.$s) {
+        min-height: auto;
+        margin-bottom: var(--static-space-xl);
+        padding-left: var(--static-space-l);
+        padding-right: var(--static-space-l);
+        width: 100%;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        
+        > * {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+        
+        :global(div[data-reveal-fx]) {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+    }
+}
+
+.introSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    @media (max-width: breakpoints.$s) {
+        min-height: auto;
+        margin-bottom: var(--static-space-xl);
+        padding-left: var(--static-space-l);
+        padding-right: var(--static-space-l);
+        width: 100%;
+        align-items: center !important;
+        text-align: center !important;
+        
+        > * {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            text-align: center !important;
+        }
+        
+        :global(div[data-reveal-fx]) {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+    }
+}
+
+.introText {
+    text-align: center !important;
+    
+    p {
+        text-align: center !important;
+    }
+    
+    @media (max-width: breakpoints.$s) {
+        font-size: var(--body-default-m-font-size);
+        padding-left: var(--static-space-l);
+        padding-right: var(--static-space-l);
+    }
+}
+
+.mainColumn {
+    @media (max-width: breakpoints.$s) {
+        max-width: 100%;
+    }
+}
+
+.calendarButton {
+    @media (max-width: breakpoints.$s) {
+        width: 100% !important;
+        justify-content: center !important;
+        align-items: center !important;
+        margin: 0 auto !important;
+        display: flex !important;
+    }
+}
+
+.textAlign {
+    text-align: center;
+    
+    @media (max-width: breakpoints.$s) {
+        text-align: center !important;
+        width: 100%;
+        display: block;
+    }
+}
+
+.blockAlign {
+    align-self: center;
+    
+    @media (max-width: breakpoints.$s) {
+        align-self: center !important;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
 @media (max-width: breakpoints.$s) {
     .textAlign {
-        text-align: center;
+        text-align: center !important;
     }
 
     .blockAlign {
-        align-self: center;
+        align-self: center !important;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 }

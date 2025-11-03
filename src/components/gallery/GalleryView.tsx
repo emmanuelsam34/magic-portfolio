@@ -1,9 +1,21 @@
 "use client";
 
 import { Media, MasonryGrid, RevealFx } from "@once-ui-system/core";
-import { gallery } from "@/resources";
+import { person } from "@/resources";
+
+const gallery = {
+  images: [] as Array<{
+    src: string;
+    alt: string;
+    orientation: "horizontal" | "vertical";
+  }>,
+};
 
 export default function GalleryView() {
+  if (!gallery.images || gallery.images.length === 0) {
+    return null;
+  }
+
   return (
     <MasonryGrid columns={2} s={{ columns: 1 }}>
       {gallery.images.map((image, index) => (

@@ -1,0 +1,103 @@
+@use "../../components/breakpoints.scss" as breakpoints;
+
+.introSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  
+  > * {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center !important;
+  }
+  
+  :global(div[data-reveal-fx]) {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+.introText {
+  text-align: center !important;
+  margin: 0 auto !important;
+  display: block !important;
+  
+  p {
+    text-align: center !important;
+  }
+  
+  @media (max-width: breakpoints.$s) {
+    max-width: 100% !important;
+    padding: 0 var(--static-space-l) !important;
+  }
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto;
+  
+  @media (max-width: breakpoints.$s) {
+    flex-direction: column !important;
+    width: 100% !important;
+    align-items: stretch !important;
+    
+    :global(button),
+    :global(a),
+    > * {
+      width: 100% !important;
+      min-width: 100% !important;
+      max-width: 100% !important;
+      flex: 1 1 auto !important;
+      text-align: center !important;
+    }
+  }
+}
+
+.heading {
+  text-align: center !important;
+  
+  @media (max-width: breakpoints.$s) {
+    font-size: var(--heading-strong-m-font-size);
+    line-height: var(--heading-strong-m-line-height);
+  }
+}
+
+.centeredText {
+  text-align: center !important;
+  margin: 0 auto !important;
+  display: block !important;
+  
+  p {
+    text-align: center !important;
+  }
+}
+
+.finalTextSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  
+  > * {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  :global(div[data-reveal-fx]) {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+}
+

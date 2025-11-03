@@ -1,5 +1,6 @@
 import { Column, Heading, Meta, Schema, Text, Button, Row, RevealFx, Card } from "@once-ui-system/core";
 import { baseURL, person } from "@/resources";
+import styles from "./contact.module.scss";
 
 export async function generateMetadata() {
   return Meta.generate({
@@ -13,7 +14,7 @@ export async function generateMetadata() {
 
 export default function Contact() {
   return (
-    <Column maxWidth="m" gap="xl" paddingTop="24" paddingX="l">
+    <Column maxWidth="m" gap="xl" paddingTop="24" paddingX="l" horizontal="center">
       <Schema
         as="webPage"
         baseURL={baseURL}
@@ -28,9 +29,9 @@ export default function Contact() {
         }}
       />
       
-      <Column gap="l" horizontal="center" align="center">
+      <Column gap="l" fillWidth horizontal="center" align="center" className={styles.introSection}>
         <RevealFx translateY="8" delay={0}>
-          <Heading align="center" variant="display-strong-m">
+          <Heading align="center" variant="display-strong-m" className={styles.heading}>
             Let's connect
           </Heading>
         </RevealFx>
@@ -40,7 +41,8 @@ export default function Contact() {
             align="center" 
             onBackground="neutral-weak" 
             variant="body-default-l"
-            style={{ maxWidth: "700px" }}
+            className={styles.introText}
+            style={{ maxWidth: "700px", textAlign: "center", margin: "0 auto" }}
           >
             I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
             Whether you're looking to enhance your CRM strategy, build lifecycle marketing programs, or create 
@@ -50,7 +52,7 @@ export default function Contact() {
       </Column>
 
       <RevealFx translateY="8" delay={0.2}>
-        <Row horizontal="center" gap="m" wrap paddingTop="l">
+        <Row horizontal="center" gap="m" wrap paddingTop="l" className={styles.buttons}>
           <Button 
             href={`mailto:${person.email}`} 
             variant="primary" 
@@ -72,7 +74,7 @@ export default function Contact() {
 
       <RevealFx translateY="8" delay={0.3}>
         <Column gap="l" paddingTop="xl">
-          <Heading align="center" variant="heading-strong-l">
+          <Heading align="center" variant="heading-strong-l" className={styles.heading}>
             What I can help with
           </Heading>
           
@@ -113,12 +115,13 @@ export default function Contact() {
       </RevealFx>
 
       <RevealFx translateY="8" delay={0.4}>
-        <Column gap="m" paddingTop="l" horizontal="center" align="center">
+        <Column gap="m" paddingTop="l" horizontal="center" align="center" className={styles.finalTextSection}>
           <Text 
             align="center" 
             onBackground="neutral-weak" 
             variant="body-default-m"
-            style={{ maxWidth: "600px" }}
+            className={styles.centeredText}
+            style={{ maxWidth: "600px", textAlign: "center", margin: "0 auto" }}
           >
             Have a project in mind? Drop me a line and let's explore how we can work together to create something 
             meaningful. I typically respond within 24-48 hours.
